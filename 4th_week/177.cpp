@@ -34,3 +34,4 @@ int main(){
     else cout<<"Element found at index "<<index<<endl;
     return 0;
 }
+
